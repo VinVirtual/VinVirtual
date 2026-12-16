@@ -45,7 +45,7 @@ const avatarBlock = reveal(0.05, `
   <rect x="${AX + 16}" y="${AY + 16}" width="132" height="26" rx="6" fill="${C.bg}" fill-opacity="0.75" stroke="${C.line}"/>
   <circle cx="${AX + 30}" cy="${AY + 29}" r="4" fill="${C.teal}" class="pulse"/>
   ${t(AX + 42, AY + 34, 'ONLINE · KL', { font: MONO, size: 12, fill: C.teal, weight: 600, ls: 1.5 })}
-  ${t(AX + 22, AY + AH - 46, 'LASHVIN M.', { font: MONO, size: 20, fill: C.ink, weight: 700, ls: 4 })}
+  ${t(AX + 22, AY + AH - 46, 'LASHVIN', { font: MONO, size: 20, fill: C.ink, weight: 700, ls: 4 })}
   ${t(AX + 22, AY + AH - 22, 'AI engineer · robots, agents, products', { font: MONO, size: 13, fill: C.teal })}`);
 
 // ---------- hero: right column ----------

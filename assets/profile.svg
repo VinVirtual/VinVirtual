@@ -50,7 +50,7 @@
   <rect x="56" y="100" width="132" height="26" rx="6" fill="#0a0f22" fill-opacity="0.75" stroke="#232c52"/>
   <circle cx="70" cy="113" r="4" fill="#45d6cf" class="pulse"/>
   <text x="82" y="118" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="600" fill="#45d6cf" text-anchor="start" letter-spacing="1.5" >ONLINE · KL</text>
-  <text x="62" y="566" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" fill="#edf0fa" text-anchor="start" letter-spacing="4" >LASHVIN M.</text>
+  <text x="62" y="566" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" fill="#edf0fa" text-anchor="start" letter-spacing="4" >LASHVIN</text>
   <text x="62" y="590" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#45d6cf" text-anchor="start" >AI engineer · robots, agents, products</text></g>
 
   <g class="r" style="animation-delay:0.15s"><text x="480" y="112" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" fill="#45d6cf" text-anchor="start" >// whoami</text></g>
