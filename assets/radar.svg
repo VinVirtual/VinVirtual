@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="AI Radar 2026-W50: top picks Zhutengjie/LocoMan, PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent, AgentExams/OlympicBench">
+<style>
+  .r{opacity:0;animation:up .6s cubic-bezier(.23,1,.32,1) forwards}
+  .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .9s cubic-bezier(.23,1,.32,1) forwards}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes pulse{50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){.r,.bar,.pulse{animation:none;opacity:1;transform:none}}
+</style>
+<rect width="1000" height="280" rx="20" fill="#0a0f22"/>
+<rect x=".5" y=".5" width="999" height="279" rx="20" fill="none" stroke="#232c52"/>
+<circle cx="44" cy="40" r="5" fill="#45d6cf" class="pulse"/>
+<text x="60" y="45" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#edf0fa" text-anchor="start" letter-spacing="3">AI RADAR</text>
+<text x="172" y="45" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#5f6a8c" text-anchor="start">/ 2026-W50 · top 3 in robotics</text>
+<text x="960" y="45" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#9aa5c4" text-anchor="end">7–13 Dec 2026: 119 entries</text>
+<line x1="40" y1="62" x2="960" y2="62" stroke="#232c52"/>
+<g class="r" style="animation-delay:0.15s">
+      <text x="40" y="98" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#ffb04a" text-anchor="start">01</text>
+      <text x="76" y="98" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#edf0fa" text-anchor="start">Zhutengjie/LocoMan</text>
+      <text x="76" y="117" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#9aa5c4" text-anchor="start">LocoMan is a benchmark for whole-body humanoid loco-manipulation across 36 tasks in six…</text>
+      <rect x="790" y="88" width="120" height="6" rx="3" fill="#232c52"/>
+      <rect class="bar" x="790" y="88" width="120" height="6" rx="3" fill="#45d6cf" style="animation-delay:0.3s"/>
+      <text x="960" y="95" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#edf0fa" text-anchor="end">58.1</text>
+      <text x="910" y="117" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#5f6a8c" text-anchor="end">unknown</text>
+    </g><g class="r" style="animation-delay:0.27s">
+      <text x="40" y="152" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#ffb04a" text-anchor="start">02</text>
+      <text x="76" y="152" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#edf0fa" text-anchor="start">PyRUA-Coder 1.0: Towards a Real-Time…</text>
+      <text x="76" y="171" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#9aa5c4" text-anchor="start">Robot-use agents must reconcile two seemingly competing objectives: real-time execution…</text>
+      <rect x="790" y="142" width="120" height="6" rx="3" fill="#232c52"/>
+      <rect class="bar" x="790" y="142" width="115" height="6" rx="3" fill="#45d6cf" style="animation-delay:0.42s"/>
+      <text x="960" y="149" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#edf0fa" text-anchor="end">55.6</text>
+      <text x="910" y="171" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#5f6a8c" text-anchor="end">unknown</text>
+    </g><g class="r" style="animation-delay:0.39s">
+      <text x="40" y="206" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="600" fill="#ffb04a" text-anchor="start">03</text>
+      <text x="76" y="206" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#edf0fa" text-anchor="start">AgentExams/OlympicBench</text>
+      <text x="76" y="225" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#9aa5c4" text-anchor="start">OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid…</text>
+      <rect x="790" y="196" width="120" height="6" rx="3" fill="#232c52"/>
+      <rect class="bar" x="790" y="196" width="113" height="6" rx="3" fill="#45d6cf" style="animation-delay:0.54s"/>
+      <text x="960" y="203" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#edf0fa" text-anchor="end">54.7</text>
+      <text x="910" y="225" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" fill="#5f6a8c" text-anchor="end">Apache-2.0</text>
+    </g>
+<line x1="40" y1="238" x2="960" y2="238" stroke="#232c52"/>
+<text x="40" y="262" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#5f6a8c" text-anchor="start">Open models, datasets and papers, ranked weekly. This strip refreshes itself daily.</text>
+<text x="960" y="262" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" fill="#45d6cf" text-anchor="end">radar.lashvin.com →</text>
+</svg>
