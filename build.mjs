@@ -17,6 +17,10 @@ const t = (x, y, s, { size = 15, fill = C.ink, font = SANS, weight = 400, anchor
   `<text x="${x}" y="${y}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${ls ? ` letter-spacing="${ls}"` : ''} ${extra}>${esc(s)}</text>`;
 const reveal = (d, body) => `<g class="r" style="animation-delay:${d}s">${body}</g>`;
 
+// The skill count and names come from the marketplace catalog, so the card cannot go out of date. Run after every VinSkills change.
+const catalog = JSON.parse(readFileSync(process.env.CATALOG || new URL('../vinskills/catalog.json', import.meta.url)));
+const SKILLS = catalog.skills.map((s) => s.name);
+
 const avatar = readFileSync(new URL('./src/avatar.jpg', import.meta.url)).toString('base64');
 
 // ---------- header bar ----------
@@ -54,7 +58,7 @@ const kv = [
   ['Now', 'Humanoid robotics at Eastworlds'],
   ['Before', 'AI agents and voice characters'],
   ['Building', 'Gathiqo · The Three Minds studio'],
-  ['Open', '29 Claude Code skills, MIT'],
+  ['Open', `${SKILLS.length} Claude Code skills, MIT`],
   ['Stack', 'Python · TypeScript · C++'],
   ['Base', 'Kuala Lumpur, Malaysia'],
 ];
@@ -155,8 +159,10 @@ const shipSvg = shipped.map(([name, line, tag, c], i) => {
 
 // ---------- open source: two marquee rows ----------
 const OY = 1252;
-const rowA = ['reel-studio', 'avatar-studio', 'dub-studio', 'podcast-studio', 'talking-head', 'site-narrator', 'course-studio', 'share-cards', 'changelog-studio', 'eval-studio', 'voice-loop', 'trace-studio', 'skill-ci'];
-const rowB = ['urdf-doctor', 'robot-viewer', 'retarget-studio', 'physics-studio', 'replay-studio', 'robot-reel', 'ar-models', 'scan-studio', 'vin-site-qa', 'vin-meter', 'vin-navigator', 'vin-docs', 'vin-squeeze', 'vin-agent-orchestration', 'vin-house-build', 'vin-scriptlens'];
+const inTheme = (...t) => catalog.skills.filter((s) => t.includes(s.theme)).map((s) => s.name);
+const makers = inTheme('vin-media', 'vin-3d', 'vin-web');
+const tools = SKILLS.filter((n) => !makers.includes(n));
+const [rowA, rowB] = [makers, tools];
 let keyframes = '';
 const marquee = (names, y, color, id, dur, reverse) => {
   let x = 0, chips = '';
@@ -170,8 +176,8 @@ const marquee = (names, y, color, id, dur, reverse) => {
   return `<g transform="translate(40 ${y})"><g class="${id}">${chips}<g transform="translate(${sw} 0)">${chips}</g></g></g>`;
 };
 const openSource = `
-  ${reveal(2.0, `${t(40, OY, '29 skills for Claude Code', { size: 24, weight: 700 })}${t(40, OY + 26, 'Video, voice, robots and dev tools that run on your own machine. MIT licence.', { size: 15, fill: C.muted })}`)}
-  ${reveal(2.1, `<g clip-path="url(#mc)" mask="url(#mm)">${marquee(rowA, OY + 48, C.teal, 'mqa', 48, false)}${marquee(rowB, OY + 88, C.blue, 'mqb', 56, true)}</g>`)}
+  ${reveal(2.0, `${t(40, OY, `${SKILLS.length} skills for Claude Code`, { size: 24, weight: 700 })}${t(40, OY + 26, 'Video, voice, robots and dev tools that run on your own machine. MIT licence.', { size: 15, fill: C.muted })}`)}
+  ${reveal(2.1, `<g clip-path="url(#mc)" mask="url(#mm)">${marquee(rowA, OY + 48, C.teal, 'mqa', rowA.length * 3.7, false)}${marquee(rowB, OY + 88, C.blue, 'mqb', rowB.length * 3.5, true)}</g>`)}
   ${reveal(2.25, `<rect x="40" y="${OY + 136}" width="${W - 80}" height="44" rx="10" fill="#060a18" stroke="${C.line}"/>
     ${t(58, OY + 164, '$', { font: MONO, size: 15, fill: C.teal, weight: 700 })}
     <clipPath id="typ"><rect class="type" x="76" y="${OY + 140}" width="0" height="36"/></clipPath>
@@ -205,7 +211,7 @@ const css = `
 ${keyframes}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.r{opacity:1}.type{width:${50 * 15 * CH + 4}px}.cur{transform:translateX(${50 * 15 * CH + 4}px)}}`;
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lashvin Manimaran, AI engineer in Kuala Lumpur. Humanoid robotics, AI agents and shipped products: Gathiqo, Doorline, Crowd Lights, Photo Drop, The Three Minds. 29 open-source Claude Code skills. www.lashvin.com">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lashvin Manimaran, AI engineer in Kuala Lumpur. Humanoid robotics, AI agents and shipped products: Gathiqo, Doorline, Crowd Lights, Photo Drop, The Three Minds. ${SKILLS.length} open-source Claude Code skills. www.lashvin.com">
 <style>${css}</style>
 <defs>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.teal}" stop-opacity=".7"/><stop offset=".5" stop-color="#4d6dff" stop-opacity=".35"/><stop offset="1" stop-color="${C.amber}" stop-opacity=".6"/></linearGradient>
@@ -239,4 +245,9 @@ ${sitesSvg}
 
 mkdirSync(new URL('./assets/', import.meta.url), { recursive: true });
 writeFileSync(new URL('./assets/profile.svg', import.meta.url), svg);
+const top = catalog.picks['vin-top'].skills.map((n) => catalog.skills.find((s) => s.name === n));
+const file = new URL('./README.md', import.meta.url);
+const readme = readFileSync(file, 'utf8').replace(/\d+ open-source Claude Code skills/, `${SKILLS.length} open-source Claude Code skills`)
+  .replace(/(<!-- top:begin -->)[\s\S]*(<!-- top:end -->)/, (_, a, b) => `${a}\n| I want to | Skill |\n| --- | --- |\n${top.map((s) => `| ${s.goal} | [${s.name}](https://github.com/${s.repo}) |`).join('\n')}\n\n[See all ${SKILLS.length} skills, with pictures](https://github.com/VinVirtual/vinskills#the-skills)\n${b}`);
+writeFileSync(file, readme);
 console.log(`assets/profile.svg ${(svg.length / 1024).toFixed(0)} KB`);
