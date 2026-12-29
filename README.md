@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.lashvin.com"><img src="assets/profile.svg" alt="Lashvin Manimaran, AI engineer in Kuala Lumpur: humanoid robotics, AI agents and shipped products. 35 open-source Claude Code skills." width="100%"></a>
+<a href="https://www.lashvin.com"><img src="assets/profile.svg" alt="Lashvin Manimaran, AI engineer in Kuala Lumpur: humanoid robotics, AI agents and shipped products. 36 open-source Claude Code skills." width="100%"></a>
 
 <a href="https://radar.lashvin.com"><img src="assets/radar.svg" alt="AI Radar: this week's top open robotics models, datasets and papers, refreshed daily." width="100%"></a>
 
@@ -30,7 +30,7 @@ Two lines inside [Claude Code](https://claude.com/claude-code) install them all:
 | Show a robot on a web page | [robot-viewer](https://github.com/VinVirtual/robot-viewer) |
 | Place a 3D model in my room | [ar-models](https://github.com/VinVirtual/ar-models) |
 
-[See all 35 skills, with pictures](https://github.com/VinVirtual/vinskills#the-skills)
+[See all 36 skills, with pictures](https://github.com/VinVirtual/vinskills#the-skills)
 <!-- top:end -->
 
 Working with agents? [vin-picker](https://github.com/VinVirtual/vin-picker) lets your agent describe its task and find the right skill by itself.
